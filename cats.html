@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find A Cat — Adopt Me</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <svg width="36" height="36" viewBox="0 0 36 36"><circle cx="18" cy="18" r="17" fill="#0e4d1f"/><text x="18" y="25" text-anchor="middle" font-size="20">🐾</text></svg>
+      <span class="nav-brand">ADOPT ME</span>
+    </a>
+    <div class="nav-center">
+      <div class="nav-item has-dropdown">
+        <span class="nav-link active">Find A Pet</span>
+        <div class="dropdown find-dropdown">
+          <a href="dogs.html" class="drop-item"><span class="drop-icon">🐶</span> Find A Dog</a>
+          <a href="cats.html" class="drop-item active-drop"><span class="drop-icon">🐱</span> Find A Cat</a>
+        </div>
+      </div>
+      <span class="nav-divider">|</span>
+      <div class="nav-item has-dropdown">
+        <span class="nav-link">All About Pets</span>
+        <div class="dropdown about-dropdown">
+          <a href="articles.html?cat=dogs" class="drop-item">Dogs &amp; Puppies</a>
+          <a href="articles.html?cat=cats" class="drop-item">Cats &amp; Kittens</a>
+        </div>
+      </div>
+    </div>
+    <a href="login.html" class="btn-login">Login / Register</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <div class="pet-tabs">
+    <a href="dogs.html" class="pet-tab"><span class="tab-icon">🐶</span> Dog</a>
+    <span class="tab-div">|</span>
+    <a href="cats.html" class="pet-tab active"><span class="tab-icon">🐱</span> Cat</a>
+  </div>
+
+  <section class="pets-grid-section">
+    <div class="pets-grid" id="petsGrid"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-logo">
+      <svg width="28" height="28" viewBox="0 0 36 36"><circle cx="18" cy="18" r="17" fill="#5cbf2a"/><text x="18" y="25" text-anchor="middle" font-size="20">🐾</text></svg>
+      <span>ADOPT ME</span>
+    </div>
+    <p class="footer-tagline">Where Tails Begin to Wag</p>
+    <p class="footer-copy">&copy; 2026 Adopt Me. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    const cats = [
+      { name:'Luna', breed:'Domestic Shorthair', location:'Manila', icon:'🐈', bg:'linear-gradient(160deg,#e8f4c0 55%,#7ab648 100%)' },
+      { name:'Mochi', breed:'Persian Mix', location:'Quezon City', icon:'🐱', bg:'linear-gradient(160deg,#c8e8f5 55%,#5a9e2a 100%)' },
+      { name:'Nala', breed:'Siamese', location:'Makati', icon:'🐈‍⬛', bg:'linear-gradient(160deg,#d8f0c0 55%,#2e8b57 100%)' },
+      { name:'Simba', breed:'Maine Coon', location:'Pasig', icon:'🐱', bg:'linear-gradient(160deg,#c8f0e0 55%,#7ab648 100%)' },
+      { name:'Cleo', breed:'Tabby', location:'Taguig', icon:'🐈', bg:'linear-gradient(160deg,#d0e8c8 55%,#5a9e2a 100%)' },
+      { name:'Kira', breed:'Ragdoll', location:'Mandaluyong', icon:'🐱', bg:'linear-gradient(160deg,#e0f0d8 55%,#2e8b57 100%)' },
+      { name:'Milo', breed:'Scottish Fold', location:'Caloocan', icon:'🐈', bg:'linear-gradient(160deg,#c8d8f0 55%,#7ab648 100%)' },
+      { name:'Aria', breed:'British Shorthair', location:'Marikina', icon:'🐈‍⬛', bg:'linear-gradient(160deg,#e8f0c0 55%,#5a9e2a 100%)' },
+    ];
+    const grid = document.getElementById('petsGrid');
+    grid.innerHTML = cats.map(c => `
+      <a href="pet-profile.html" class="pet-card">
+        <div class="pet-card-img" style="background:${c.bg};">${c.icon}</div>
+        <div class="pet-card-body">
+          <p class="pet-hi">HI! My Name is:</p>
+          <p class="pet-name">${c.name}</p>
+          <p class="pet-detail">Pet Breed: ${c.breed}</p>
+          <p class="pet-detail">Location: ${c.location}</p>
+        </div>
+      </a>`).join('');
+  </script>
+</body>
+</html>

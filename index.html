@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adopt Me — Where Tails Begin to Wag</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <svg width="36" height="36" viewBox="0 0 36 36"><circle cx="18" cy="18" r="17" fill="#0e4d1f"/><text x="18" y="25" text-anchor="middle" font-size="20">🐾</text></svg>
+      <span class="nav-brand">ADOPT ME</span>
+    </a>
+    <div class="nav-center">
+      <div class="nav-item has-dropdown" id="findPetNav">
+        <span class="nav-link active">Find A Pet</span>
+        <div class="dropdown find-dropdown">
+          <a href="dogs.html" class="drop-item"><span class="drop-icon">🐶</span> Find A Dog</a>
+          <a href="cats.html" class="drop-item"><span class="drop-icon">🐱</span> Find A Cat</a>
+        </div>
+      </div>
+      <span class="nav-divider">|</span>
+      <div class="nav-item has-dropdown" id="aboutPetNav">
+        <span class="nav-link">All About Pets</span>
+        <div class="dropdown about-dropdown">
+          <a href="articles.html?cat=dogs" class="drop-item">Dogs &amp; Puppies</a>
+          <a href="articles.html?cat=cats" class="drop-item">Cats &amp; Kittens</a>
+        </div>
+      </div>
+    </div>
+    <a href="login.html" class="btn-login">Login / Register</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-split">
+      <div class="hero-half hero-dog">
+        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&q=80" alt="Happy dog" />
+      </div>
+      <div class="hero-half hero-cat">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800&q=80" alt="Happy cat" />
+      </div>
+    </div>
+    <div class="hero-overlay">
+      <h1 class="hero-title">Where Tails Begin to Wag</h1>
+      <div class="hero-pet-btns">
+        <a href="dogs.html" class="pet-type-btn">
+          <span class="ptb-icon">🐶</span>
+          <span class="ptb-label">Dog</span>
+        </a>
+        <a href="cats.html" class="pet-type-btn">
+          <span class="ptb-icon">🐱</span>
+          <span class="ptb-label">Cat</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS SECTION -->
+  <section class="process-section">
+    <h2 class="section-heading">Our Simple Adoption Process</h2>
+    <div class="process-grid">
+      <div class="process-card">
+        <div class="process-num">1.</div>
+        <h3 class="process-title">Application</h3>
+        <p>We start by getting to know you. Fill out our online application to help us understand your living environment and lifestyle needs.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-num">2.</div>
+        <h3 class="process-title">Meet &amp; Greet</h3>
+        <p>Visit our district to spend quality time with your potential new companion, ensuring an organic connection and mutual comfort.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-num">3.</div>
+        <h3 class="process-title">Welcome Home</h3>
+        <p>We finalize the paperwork and wellness plan, officially welcoming a new member into your forever home with our ongoing support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PETS -->
+  <section class="featured-section">
+    <div class="featured-header">
+      <h2 class="section-heading light">Meet Some Friends</h2>
+      <a href="dogs.html" class="btn-outline-light">View All Pets →</a>
+    </div>
+    <div class="featured-grid">
+      <a href="pet-profile.html" class="pet-card">
+        <div class="pet-card-img" style="background: linear-gradient(160deg,#c8e8f5 55%,#7ab648 100%);">🐕</div>
+        <div class="pet-card-body">
+          <p class="pet-hi">HI! My Name is:</p>
+          <p class="pet-name">Buddy</p>
+          <p class="pet-detail">Pet Breed: Golden Retriever</p>
+          <p class="pet-detail">Location: Manila</p>
+        </div>
+      </a>
+      <a href="pet-profile.html" class="pet-card">
+        <div class="pet-card-img" style="background: linear-gradient(160deg,#d8f0c0 55%,#5a9e2a 100%);">🐶</div>
+        <div class="pet-card-body">
+          <p class="pet-hi">HI! My Name is:</p>
+          <p class="pet-name">Max</p>
+          <p class="pet-detail">Pet Breed: German Shepherd</p>
+          <p class="pet-detail">Location: Quezon City</p>
+        </div>
+      </a>
+      <a href="pet-profile.html" class="pet-card">
+        <div class="pet-card-img" style="background: linear-gradient(160deg,#e8f4c0 55%,#7ab648 100%);">🐈</div>
+        <div class="pet-card-body">
+          <p class="pet-hi">HI! My Name is:</p>
+          <p class="pet-name">Luna</p>
+          <p class="pet-detail">Pet Breed: Persian Mix</p>
+          <p class="pet-detail">Location: Makati</p>
+        </div>
+      </a>
+      <a href="pet-profile.html" class="pet-card">
+        <div class="pet-card-img" style="background: linear-gradient(160deg,#c0e8d8 55%,#2e8b57 100%);">🐱</div>
+        <div class="pet-card-body">
+          <p class="pet-hi">HI! My Name is:</p>
+          <p class="pet-name">Mochi</p>
+          <p class="pet-detail">Pet Breed: Siamese</p>
+          <p class="pet-detail">Location: Pasig</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <svg width="28" height="28" viewBox="0 0 36 36"><circle cx="18" cy="18" r="17" fill="#5cbf2a"/><text x="18" y="25" text-anchor="middle" font-size="20">🐾</text></svg>
+      <span>ADOPT ME</span>
+    </div>
+    <p class="footer-tagline">Where Tails Begin to Wag</p>
+    <p class="footer-copy">&copy; 2026 Adopt Me. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

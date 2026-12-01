@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buddy — Adopt Me</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <svg width="36" height="36" viewBox="0 0 36 36"><circle cx="18" cy="18" r="17" fill="#0e4d1f"/><text x="18" y="25" text-anchor="middle" font-size="20">🐾</text></svg>
+      <span class="nav-brand">ADOPT ME</span>
+    </a>
+    <div class="nav-center">
+      <div class="nav-item has-dropdown">
+        <span class="nav-link active">Find A Pet</span>
+        <div class="dropdown find-dropdown">
+          <a href="dogs.html" class="drop-item"><span class="drop-icon">🐶</span> Find A Dog</a>
+          <a href="cats.html" class="drop-item"><span class="drop-icon">🐱</span> Find A Cat</a>
+        </div>
+      </div>
+      <span class="nav-divider">|</span>
+      <div class="nav-item has-dropdown">
+        <span class="nav-link">All About Pets</span>
+        <div class="dropdown about-dropdown">
+          <a href="articles.html?cat=dogs" class="drop-item">Dogs &amp; Puppies</a>
+          <a href="articles.html?cat=cats" class="drop-item">Cats &amp; Kittens</a>
+        </div>
+      </div>
+    </div>
+    <a href="login.html" class="btn-login">Login / Register</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <section class="profile-section">
+    <!-- TOP: Photo + Info -->
+    <div class="profile-top">
+      <div class="profile-photo">
+        <div class="profile-photo-inner">🐕</div>
+      </div>
+      <div class="profile-info-card">
+        <h2 class="profile-info-title">Behavior</h2>
+        <ul class="profile-info-list">
+          <li><strong>Personality:</strong> Playful, Affectionate, Loyal</li>
+          <li><strong>House-Trained:</strong> Yes</li>
+        </ul>
+        <h2 class="profile-info-title" style="margin-top:16px;">Health</h2>
+        <ul class="profile-info-list">
+          <li><strong>Spayed/Neutered:</strong> Yes</li>
+          <li><strong>Vaccinated:</strong> Yes</li>
+          <li><strong>Physical Defects:</strong> None</li>
+        </ul>
+        <a href="login.html" class="btn-adopt">Adopt Me 🐾</a>
+      </div>
+    </div>
+
+    <!-- BOTTOM: ID Card -->
+    <div class="profile-id-card">
+      <div class="profile-id-left">
+        <p class="id-hi">HI! I'm</p>
+        <h1 class="id-name">Buddy</h1>
+        <p class="id-breed">Golden Retriever</p>
+        <p class="id-location">📍 Located at Manila City Shelter</p>
+      </div>
+      <div class="profile-id-stats">
+        <div class="id-stat"><span class="stat-label">Age</span><span class="stat-val">2 years</span></div>
+        <div class="id-stat"><span class="stat-label">Color</span><span class="stat-val">Golden</span></div>
+        <div class="id-stat"><span class="stat-label">Gender</span><span class="stat-val">Male</span></div>
+        <div class="id-stat"><span class="stat-label">Size</span><span class="stat-val">28 kg</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-logo">
+      <svg width="28" height="28" viewBox="0 0 36 36"><circle cx="18" cy="18" r="17" fill="#5cbf2a"/><text x="18" y="25" text-anchor="middle" font-size="20">🐾</text></svg>
+      <span>ADOPT ME</span>
+    </div>
+    <p class="footer-tagline">Where Tails Begin to Wag</p>
+    <p class="footer-copy">&copy; 2026 Adopt Me. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

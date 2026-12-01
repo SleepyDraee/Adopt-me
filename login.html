@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — Adopt Me</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <svg width="36" height="36" viewBox="0 0 36 36"><circle cx="18" cy="18" r="17" fill="#0e4d1f"/><text x="18" y="25" text-anchor="middle" font-size="20">🐾</text></svg>
+      <span class="nav-brand">ADOPT ME</span>
+    </a>
+    <div class="nav-center">
+      <div class="nav-item has-dropdown">
+        <span class="nav-link">Find A Pet</span>
+        <div class="dropdown find-dropdown">
+          <a href="dogs.html" class="drop-item"><span class="drop-icon">🐶</span> Find A Dog</a>
+          <a href="cats.html" class="drop-item"><span class="drop-icon">🐱</span> Find A Cat</a>
+        </div>
+      </div>
+      <span class="nav-divider">|</span>
+      <div class="nav-item has-dropdown">
+        <span class="nav-link">All About Pets</span>
+        <div class="dropdown about-dropdown">
+          <a href="articles.html?cat=dogs" class="drop-item">Dogs &amp; Puppies</a>
+          <a href="articles.html?cat=cats" class="drop-item">Cats &amp; Kittens</a>
+        </div>
+      </div>
+    </div>
+    <a href="login.html" class="btn-login">Login / Register</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <div class="login-layout">
+    <!-- LEFT: Hero -->
+    <div class="login-hero">
+      <div class="login-hero-split">
+        <div class="lh-half lh-dog">🐕</div>
+        <div class="lh-half lh-cat">🐈</div>
+      </div>
+      <div class="login-hero-overlay">
+        <h2 class="login-hero-title">Where Tails Begin to Wag</h2>
+        <div class="login-pet-btns">
+          <a href="dogs.html" class="pet-type-btn small"><span class="ptb-icon">🐶</span><span class="ptb-label">Dog</span></a>
+          <a href="cats.html" class="pet-type-btn small"><span class="ptb-icon">🐱</span><span class="ptb-label">Cat</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Auth Panel -->
+    <div class="login-panel" id="loginPanel">
+      <div class="login-panel-logo">
+        <svg width="44" height="44" viewBox="0 0 36 36"><circle cx="18" cy="18" r="17" fill="#5cbf2a"/><text x="18" y="25" text-anchor="middle" font-size="20">🐾</text></svg>
+        <span class="login-panel-brand">ADOPT ME</span>
+      </div>
+
+      <div class="auth-toggle">
+        <button class="auth-toggle-btn active" id="tabLogin" onclick="switchTab('login')">Log In</button>
+        <button class="auth-toggle-btn" id="tabRegister" onclick="switchTab('register')">Register</button>
+      </div>
+
+      <!-- LOGIN FORM -->
+      <div id="formLogin" class="auth-form">
+        <h2 class="login-title">Log in or create<br>an ADOPT ME<br>account</h2>
+        <input type="email" class="auth-input" placeholder="Email address" />
+        <input type="password" class="auth-input" placeholder="Password" />
+        <button class="btn-auth-primary" onclick="window.location='index.html'">Log In</button>
+        <p class="auth-switch">Don't have an account? <a href="#" onclick="switchTab('register')">Register here</a></p>
+      </div>
+
+      <!-- REGISTER FORM -->
+      <div id="formRegister" class="auth-form" style="display:none;">
+        <h2 class="login-title">Create your<br>ADOPT ME<br>account</h2>
+        <input type="text" class="auth-input" placeholder="Full name" />
+        <input type="email" class="auth-input" placeholder="Email address" />
+        <input type="password" class="auth-input" placeholder="Password" />
+        <input type="password" class="auth-input" placeholder="Confirm password" />
+        <button class="btn-auth-primary" onclick="window.location='index.html'">Create Account</button>
+        <p class="auth-switch">Already have an account? <a href="#" onclick="switchTab('login')">Log in here</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+  <script>
+    function switchTab(tab) {
+      document.getElementById('tabLogin').classList.toggle('active', tab === 'login');
+      document.getElementById('tabRegister').classList.toggle('active', tab === 'register');
+      document.getElementById('formLogin').style.display = tab === 'login' ? 'flex' : 'none';
+      document.getElementById('formRegister').style.display = tab === 'register' ? 'flex' : 'none';
+    }
+  </script>
+</body>
+</html>
